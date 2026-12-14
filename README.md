@@ -1,5 +1,18 @@
 # ⚽ Quinieleros Premium — Plataforma Full-Stack de Análisis, Escrutinio y Reducción
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django%20REST-Framework-092E20?logo=django&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-Beat%20%26%20Worker-37814A?logo=celery&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-7%20Cache%20%26%20Broker-DC382D?logo=redis&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)
+![React](https://img.shields.io/badge/React-SPA-61DAFB?logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-Build-646CFF?logo=vite&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-Studio%20Local-000000?logo=flask&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-Vectorized-013243?logo=numpy&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-Reverse%20Proxy-009639?logo=nginx&logoColor=white)
+
 Plataforma web integral para la gestión, análisis estadístico, automatización de datos, comprobación masiva de apuestas y optimización de combinaciones de **La Quiniela** (`1X2` y `Pleno al 15`).
 
 El sistema combina un **frontend interactivo en React + TypeScript + Vite (`quiniela-app`)**, un **backend en Django + Django REST Framework (`quiniela-backend`)** respaldado por **PostgreSQL, Redis y Celery** en contenedores **Docker**, junto con una herramienta complementaria de generación y reducción vectorizada de combinaciones (**Quiniela Studio Local**) desarrollada en **Flask y NumPy**.
