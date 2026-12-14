@@ -302,39 +302,10 @@ Aplicación web complementaria en Flask + NumPy que permite:
 
 En el entorno de producción (`~/QUINIELAS`), todo el stack corre mediante contenedores Docker definidos en `docker-compose.yml` y configurados mediante `.env`:
 
-* **`quiniela_frontend`:** Nginx sirviendo el build de `quiniela-app` (puertos `80` y `443`).
-* **`quiniela_backend`:** Django + Gunicorn (`quiniela-backend`, puerto interno `8000`).
+* **`quiniela_frontend`:** Nginx sirviendo el build de `quiniela-app`.
+* **`quiniela_backend`:** Django + Gunicorn (`quiniela-backend`).
 * **`quiniela_celery` y `quiniela_celery_beat`:** Workers y planificador periódico de tareas Celery.
 * **`quiniela_db`:** Base de datos relacional (`postgres:16-alpine`).
 * **`quiniela_redis`:** Caché y broker de mensajes (`redis:7-alpine`).
 * **`quiniela_stats`:** Analizador de tráfico web sobre `nginx_logs/` (`allinurl/goaccess`).
 * **`quiniela_watchtower`:** Monitorización y actualización automática de contenedores (`containrrr/watchtower`).
-
-
-## 💻 Ejecución en Desarrollo Local
-### Frontend (`quiniela-app`)
-
-```bash
-cd quiniela-app
-npm install
-npm run dev
-```
-
-### Backend (`quiniela-backend`)
-
-```bash
-cd quiniela-backend
-pip install -r requirements.txt
-python manage.py migrate
-python manage.py runserver
-```
-
-### Quiniela Studio Local (`flask_quiniela.py`)
-
-```bash
-cd script_quiniela_reducciones
-pip install flask numpy
-python flask_quiniela.py
-```
-
-La interfaz local estará disponible en `http://127.0.0.1:5000`.
